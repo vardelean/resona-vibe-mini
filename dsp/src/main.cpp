@@ -79,7 +79,7 @@ float get_param(const void *s, uint32_t index)
 
 const resona_module kModule = {
     RESONA_MODULE_ABI, sizeof(resona_module),
-    "org.vard.vibe-mini", "Vibe Mini", "0.1.0",
+    "org.vard.vibe-mini", "Vibe Mini", "1.0.0",
     RESONA_LAYOUT_MONO, RESONA_RATE_48000,
     sizeof(State), P_COUNT, kParams, nullptr,
     init, reset, set_param, process, ui_draw, on_event, get_param,

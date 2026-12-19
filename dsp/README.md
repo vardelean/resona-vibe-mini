@@ -78,4 +78,5 @@ Manufacturing, Inc.; Vibe Mini is not affiliated with Dunlop or Shin-ei.
 
 ## Changes
 
+- 1.0.0: First release: lamp and four-cell model, grey-box phase stages, DEPTH control.
 - 0.1.0: First version.

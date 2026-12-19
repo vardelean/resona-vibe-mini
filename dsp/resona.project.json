@@ -1,7 +1,7 @@
 {
   "name": "Vibe Mini",
   "id": "org.vard.vibe-mini",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "api": 1,
   "description": "Uni-Vibe-style chorus/vibrato for RESONA BOX: one LFO, an incandescent lamp with a thermal model, and four mismatched photocells driving four all-pass stages.",
   "sources": [
