@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "graph": {
+    "version": 1,
+    "nodes": [
+      {
+        "id": "input",
+        "kind": "input",
+        "x": 0.0,
+        "y": 0.0,
+        "params": {},
+        "expose": {},
+        "options": {}
+      },
+      {
+        "id": "output",
+        "kind": "output",
+        "x": 0.0,
+        "y": 0.0,
+        "params": {},
+        "expose": {},
+        "options": {}
+      },
+      {
+        "id": "vibelfo1",
+        "kind": "vibelfo",
+        "x": 0.0,
+        "y": 0.0,
+        "params": {
+          "skew": 12.0,
+          "speed": 4.05
+        },
+        "expose": {
+          "labmod_skew_anchor": false,
+          "labmod_skew_depth": false,
+          "labmod_skew_max": false,
+          "labmod_skew_min": false,
+          "labmod_skew_span": false,
+          "labmod_speed_anchor": false,
+          "labmod_speed_depth": false,
+          "labmod_speed_max": false,
+          "labmod_speed_min": false,
+          "labmod_speed_span": false,
+          "skew": false,
+          "speed": true
+        },
+        "options": {},
+        "box": {
+          "speed": {
+            "slot": 0,
+            "label": "Speed"
+          }
+        }
+      },
+      {
+        "id": "vibelamp1",
+        "kind": "vibelamp",
+        "x": 0.0,
+        "y": 0.0,
+        "params": {
+          "bias": 29.0,
+          "intensity": 46.0,
+          "lag": 1.09
+        },
+        "expose": {
+          "bias": true,
+          "intensity": true,
+          "labmod_bias_anchor": false,
+          "labmod_bias_depth": false,
+          "labmod_bias_max": false,
+          "labmod_bias_min": false,
+          "labmod_bias_span": false,
+          "labmod_intensity_anchor": false,
+          "labmod_intensity_depth": false,
+          "labmod_intensity_max": false,
+          "labmod_intensity_min": false,
+          "labmod_intensity_span": false,
+          "labmod_lag_anchor": false,
+          "labmod_lag_depth": false,
+          "labmod_lag_max": false,
+          "labmod_lag_min": false,
+          "labmod_lag_span": false,
+          "lag": true
+        },
+        "options": {},
+        "box": {
+          "bias": {
+            "slot": 4,
+            "label": "Bias"
+          },
+          "intensity": {
+            "slot": 1,
+            "label": "Intensity"
+          },
+          "lag": {
+            "slot": 5,
+            "label": "Lamp Lag"
+          }
+        }
+      },
+      {
+        "id": "vibestage1",
+        "kind": "vibestage",
+        "x": 0.0,
+        "y": 0.0,
+        "params": {
+          "alpha": 0.96,
+          "beta": 1.12,
+          "cap": 15.0,
+          "cdc": 1.0,
+          "cell": 2.0,
+          "rbright": 10.6,
+          "rser": 4.7,
+          "spread": 79.0
+        },
+        "expose": {
+          "cap": false,
+          "cell": false,
+          "labmod_cap_anchor": false,
+          "labmod_cap_depth": false,
+          "labmod_cap_max": false,
+          "labmod_cap_min": false,
+          "labmod_cap_span": false,
+          "labmod_spread_anchor": false,
+          "labmod_spread_depth": false,
+          "labmod_spread_max": false,
+          "labmod_spread_min": false,
+          "labmod_spread_span": false,
+          "spread": false
+        },
+        "options": {}
+      },
+      {
+        "id": "vibestage2",
+        "kind": "vibestage",
+        "x": 0.0,
+        "y": 0.0,
+        "params": {
+          "alpha": 0.98,
+          "beta": 1.09,
+          "cap": 220.0,
+          "cdc": 1.0,
+          "cell": 1.0,
+          "rbright": 5.74,
+          "rser": 4.7,
+          "spread": 79.0
+        },
+        "expose": {
+          "cap": false,
+          "cell": false,
+          "labmod_cap_anchor": false,
+          "labmod_cap_depth": false,
+          "labmod_cap_max": false,
+          "labmod_cap_min": false,
+          "labmod_cap_span": false,
+          "labmod_spread_anchor": false,
+          "labmod_spread_depth": false,
+          "labmod_spread_max": false,
+          "labmod_spread_min": false,
+          "labmod_spread_span": false,
+          "spread": false
+        },
+        "options": {}
+      },
+      {
+        "id": "vibestage3",
+        "kind": "vibestage",
+        "x": 0.0,
+        "y": 0.0,
+        "params": {
+          "alpha": 0.97,
+          "beta": 1.1,
+          "cap": 0.47,
+          "cdc": 1.0,
+          "cell": 3.0,
+          "rbright": 6.43,
+          "rser": 4.7,
+          "spread": 79.0
+        },
+        "expose": {
+          "cap": false,
+          "cell": false,
+          "labmod_cap_anchor": false,
+          "labmod_cap_depth": false,
+          "labmod_cap_max": false,
+          "labmod_cap_min": false,
+          "labmod_cap_span": false,
+          "labmod_spread_anchor": false,
+          "labmod_spread_depth": false,
+          "labmod_spread_max": false,
+          "labmod_spread_min": false,
+          "labmod_spread_span": false,
+          "spread": false
+        },
+        "options": {}
+      },
+      {
+        "id": "vibestage4",
+        "kind": "vibestage",
+        "x": 0.0,
+        "y": 0.0,
+        "params": {
+          "alpha": 0.95,
+          "beta": 1.09,
+          "cap": 4.7,
+          "cdc": 1.0,
+          "cell": 3.0,
+          "rbright": 5.2,
+          "rser": 4.7,
+          "spread": 79.0
+        },
+        "expose": {
+          "cap": false,
+          "cell": false,
+          "labmod_cap_anchor": false,
+          "labmod_cap_depth": false,
+          "labmod_cap_max": false,
+          "labmod_cap_min": false,
+          "labmod_cap_span": false,
+          "labmod_spread_anchor": false,
+          "labmod_spread_depth": false,
+          "labmod_spread_max": false,
+          "labmod_spread_min": false,
+          "labmod_spread_span": false,
+          "spread": false
+        },
+        "options": {}
+      },
+      {
+        "id": "vibemix1",
+        "kind": "vibemix",
+        "x": 0.0,
+        "y": 0.0,
+        "params": {
+          "depth": -2.5,
+          "mode": 0.0,
+          "volume": -2.1
+        },
+        "expose": {
+          "labmod_volume_anchor": false,
+          "labmod_volume_depth": false,
+          "labmod_volume_max": false,
+          "labmod_volume_min": false,
+          "labmod_volume_span": false,
+          "mode": false,
+          "volume": true
+        },
+        "options": {},
+        "box": {
+          "depth": {
+            "slot": 2,
+            "label": "Depth"
+          },
+          "volume": {
+            "slot": 3,
+            "label": "Volume"
+          }
+        }
+      }
+    ],
+    "cables": [
+      {
+        "from": "vibelfo1.out",
+        "to": "vibelamp1.lfo"
+      },
+      {
+        "from": "input.out",
+        "to": "vibestage1.in"
+      },
+      {
+        "from": "vibestage1.out",
+        "to": "vibestage2.in"
+      },
+      {
+        "from": "vibestage2.out",
+        "to": "vibestage3.in"
+      },
+      {
+        "from": "vibestage3.out",
+        "to": "vibestage4.in"
+      },
+      {
+        "from": "vibelamp1.light",
+        "to": "vibestage1.light"
+      },
+      {
+        "from": "vibelamp1.light",
+        "to": "vibestage2.light"
+      },
+      {
+        "from": "vibelamp1.light",
+        "to": "vibestage3.light"
+      },
+      {
+        "from": "vibelamp1.light",
+        "to": "vibestage4.light"
+      },
+      {
+        "from": "input.out",
+        "to": "vibemix1.dry"
+      },
+      {
+        "from": "vibestage4.out",
+        "to": "vibemix1.wet"
+      },
+      {
+        "from": "vibemix1.out",
+        "to": "output.in"
+      }
+    ]
+  },
+  "synced": {
+    "flow": "9deec3350cef7b74",
+    "code": "76980cadb6660075",
+    "generated": true
+  },
+  "presentation": {
+    "description": "Uni-Vibe: one LFO drives an incandescent lamp (thermal model) that four mismatched photocells watch; each sets one of four all-pass stages. Chorus or Vibrato out."
+  }
+}
